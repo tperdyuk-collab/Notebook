@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Notebook icon">
+  <defs>
+    <linearGradient id="g" x1="20" y1="14" x2="108" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="0.52" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#22C55E"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="#10131f"/>
+  <path d="M39 23h50c8 0 14 6 14 14v66c0 5-4 9-9 9H37c-7 0-12-5-12-12V37c0-8 6-14 14-14Z" fill="url(#g)"/>
+  <path d="M44 45h36M44 63h43M44 81h27" stroke="white" stroke-width="8" stroke-linecap="round" opacity=".92"/>
+  <path d="M34 28v78" stroke="#10131f" stroke-width="7" stroke-linecap="round" opacity=".45"/>
+</svg>
